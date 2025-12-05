@@ -1,0 +1,12 @@
+FROM nginx:alpine
+
+# Копирование конфигурации Nginx
+COPY docker/nginx.conf /etc/nginx/nginx.conf
+
+# Создание директории для логов
+RUN mkdir -p /var/log/nginx
+
+EXPOSE 80
+
+CMD ["nginx", "-g", "daemon off;"]
+

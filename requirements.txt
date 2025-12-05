@@ -1,0 +1,23 @@
+# Backend dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+sqlalchemy==2.0.23
+asyncpg==0.29.0
+pgvector==0.2.4
+python-multipart==0.0.6
+aiofiles==23.2.1
+
+# Bot dependencies
+aiogram==3.3.0
+aiohttp==3.9.1
+
+# ML dependencies
+torch==2.1.0
+torchvision==0.16.0
+open-clip-torch==2.24.0
+pillow==10.1.0
+numpy==1.26.2
+
+# Utilities
+python-dotenv==1.0.0
+
